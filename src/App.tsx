@@ -413,7 +413,7 @@ export default function App() {
                     </div>
                     <div>
                       <label className="text-sm">Quantity</label>
-                      <input type="number" min={1} className="mt-1 w-full border rounded-lg p-2" value={quantity} onChange={(e) => setQuantity(parseInt(e.target.value or "1", 10))} />
+                      <input type="number" min={1} className="mt-1 w-full border rounded-lg p-2" value={quantity} onChange={(e) => setQuantity(parseInt(e.target.value || "1", 10))} />
                     </div>
                     <div>
                       <label className="text-sm">Seller</label>
